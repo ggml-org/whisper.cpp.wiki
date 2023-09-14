@@ -1,0 +1,2 @@
+# [Technical Details](https://github.com/ggerganov/whisper.cpp/wiki/Technical-Details#introduction)
+## [Log Mel Spectrogram](https://github.com/ggerganov/whisper.cpp/wiki/Technical-Details#log-mel-spectrogram)
